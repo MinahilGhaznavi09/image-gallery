@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="gallery-container">
+        <h1>Few Beautiful Views Of The World</h1>
+        
+        <div class="gallery-grid">
+            <div class="gallery-item"><img src="bird 2.jpg" alt="Beautiful bird" class="gallery-img"></div>
+            <div class="gallery-item"><img src="bird 3.jpeg" alt="beautiful birds" class="gallery-img"></div>
+            <div class="gallery-item"><img src="flower.webp" alt="pretty flowers" class="gallery-img"></div>
+            <div class="gallery-item"><img src="flower 6.jpg" alt="pretty flowers" class="gallery-img"></div>
+            <div class="gallery-item"><img src="mountains 1.jpg" alt="mountain" class="gallery-img"></div>
+            <div class="gallery-item"><img src="sunset 4.jpg" alt="sunset" class="gallery-img"></div>
+        </div>
+    </div>
+
+    <div id="lightbox" class="lightbox">
+        <span class="close-btn">&times;</span>
+        <button class="nav-btn prev-btn">&#10094;</button>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="Popup Image">
+            <div id="lightbox-caption"></div>
+        </div>
+        <button class="nav-btn next-btn">&#10095;</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
